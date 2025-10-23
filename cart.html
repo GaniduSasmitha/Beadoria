@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Cart - Beadoria</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="./CSS/style.css" />
+  <link rel="stylesheet" href="./CSS/cart.css">
+
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="./images/logo.jpg" alt="Beadoria Jewelry Logo" class="logo">
+      <div class="brand">
+        <h1>Beadoria</h1>
+        <p class="tagline">Beaded.Bold.Bliss</p>
+      </div>
+    </div>
+    <a href="index.html" class="back-btn">
+      <i class="fa-solid fa-arrow-left"></i>
+      <span class="cart-text">To Shop</span>
+    </a>
+  </header>
+
+  <main id="cart-items" class="cart-page"></main>
+
+  <div class="cart-footer">
+    <p id="total"></p>
+    <div class="cart-actions">
+      <button onclick="clearCart()" class="clear-btn">Clear Cart</button>
+      <button onclick="sendToWhatsApp()">Order via WhatsApp</button>
+    </div>
+  </div>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>Beadoria</h3>
+      <p>Elegant handmade jewelry crafted with love and sparkle ✨</p>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p><i class="fa-solid fa-phone"></i> +94 76 830 9656</p>
+      <p><i class="fa-solid fa-envelope"></i> beadoria.handmadejewelry@gmail.com</p>
+      <p><i class="fa-solid fa-location-dot"></i> Colombo, Sri Lanka</p>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <a href="https://www.tiktok.com/@beadoria81?_t=ZS-90axjf3ZHnu&_r=1" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-tiktok"></i> TikTok
+      </a>
+      <a href="https://www.instagram.com/beadoria_bliss?igsh=MXdkOW1nODl5aXd3aw==" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-instagram"></i> Instagram
+      </a>
+      <a href="https://www.facebook.com/share/17VLJ6q3jG/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-facebook-f"></i> Facebook
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Beadoria Handmade Jewelry. All rights reserved.</p>
+  </div>
+</footer>
+
+
+  <script src="./JS/script.js"></script>
+</body>
+</html>

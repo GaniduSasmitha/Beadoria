@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beadoria Jewelry</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="./CSS/style.css" />
+  <link rel="stylesheet" href="./CSS/index.css" />
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="./images/logo.jpg" alt="Beadoria Jewelry Logo" class="logo">
+      <div class="brand">
+        <h1>Beadoria</h1>
+        <p class="tagline">Beaded.Bold.Bliss</p>
+      </div>
+    </div>
+
+
+
+    <a href="cart.html" class="cart-btn">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span class="cart-text">Cart</span>
+      <span id="cart-count">0</span>
+    </a>
+  </header>
+
+      <!-- 🔍 Search Bar -->
+    <div class="search-container">
+      <input type="text" id="search-bar" placeholder="Search jewelry...">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+
+  <main class="product-container">
+    <div class="product" onclick="viewProduct('Floral Daisy Beaded ring and Bracelet stack', 850, './images/1.jpg')">
+      <img src="./images/1.jpg" alt="Floral Daisy Beaded ring and Bracelet stack">
+      <h3>Floral Daisy Beaded ring and Bracelet stack</h3>
+      <p class="price">Rs. 850.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Floral Daisy Beaded ring and Bracelet stack', 850)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('Minimal Silver Chain Bracelet', 250, './images/2.jpg')">
+      <img src="./images/2.jpg" alt="Minimal Silver Chain Bracelet">
+      <h3>Minimal Silver Chain Bracelet</h3>
+      <p class="price">Rs. 250.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Minimal Silver Chain Bracelet', 250)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('Blue and White Beaded Bracelet', 350, './images/4.jpg')">
+      <img src="./images/4.jpg" alt="Blue and White Beaded Bracelet">
+      <h3>Blue and White Beaded Bracelet</h3>
+      <p class="price">Rs. 350.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Blue and White Beaded Bracelet', 350)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('Layered Necklace', 550, './images/21.jpg')">
+      <img src="./images/21.jpg" alt="Layered Necklace">
+      <h3>Layered Necklace ith Moon and Pearl Accents</h3>
+      <p class="price">Rs. 550.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Layered Necklace', 550)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('Floral Daisy Bracelets', 250, './images/7.jpg')">
+      <img src="./images/5.jpg" alt="Floral-Bracelets">
+      <h3>Floral Daisy Bracelets Each</h3>
+      <p class="price">Rs. 250.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Floral Daisy Bracelets', 250)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('Pearl Bar Gold Chain Bracelet', 250, './images/8.jpg')">
+      <img src="./images/8.jpg" alt="Pearl Bar Gold Chain Bracelet">
+      <h3>Pearl Bar Gold Chain Bracelet</h3>
+      <p class="price">Rs. 250.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Pearl Bar Gold Chain Bracelet', 250)">Buy on WhatsApp</button>
+    </div>
+
+      <div class="product" onclick="viewProduct('Pearl and Crystal Chip Bracelet', 350, './images/9.jpg')">
+      <img src="./images/9.jpg" alt="Pearl and Crystal Chip Bracelet">
+      <h3>Pearl and Crystal Chip Bracelet</h3>
+      <p class="price">Rs. 350.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Pearl and Crystal Chip Bracele', 350)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('Bow Tie Sliver Chain phone charm', 650, './images/10.jpg')">
+      <img src="./images/10.jpg" alt="Bow Tie Sliver Chain phone charm">
+      <h3>Bow Tie Sliver Chain Phone Charm</h3>
+      <p class="price">Rs. 650.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Bow Tie Sliver Chain phone charm', 650)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('Floral Daisy Chain Necklace', 350, './images/11.jpg')">
+      <img src="./images/11.jpg" alt="Floral Daisy Chain Necklace">
+      <h3>Floral Daisy Chain Necklace</h3>
+      <p class="price">Rs. 350.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Floral Daisy Chain Necklace', 350)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('Beaded Scrunchies', 60, './images/12.jpg')">
+      <img src="./images/12.jpg" alt="Beaded Scrunchies">
+      <h3>Beaded Scrunchies Each</h3>
+      <p class="price">Rs. 60.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Beaded Scrunchies', 60)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('Blue and Rose Hair Clips', 150, './images/13.jpg')">
+      <img src="./images/13.jpg" alt="Blue and Rose Hair Clips">
+      <h3>Blue and Rose Hair Clip Each</h3>
+      <p class="price">Rs. 150.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Blue and Rose Hair Clips', 150)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('Black and White Hair Clips', 150, './images/14.jpg')">
+      <img src="./images/14.jpg" alt="Black and White Hair Clips">
+      <h3>Black and White Hair Clip Each</h3>
+      <p class="price">Rs. 150.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Black and White Hair Clips', 150)">Buy on WhatsApp</button>
+    </div>
+
+        <div class="product" onclick="viewProduct('Macaron Flowers Hair Clips', 150, './images/15.jpg')">
+      <img src="./images/15.jpg" alt="Macaron Flowers Hair Clips">
+      <h3>Macaron Flowers Hair Clip Each </h3>
+      <p class="price">Rs. 150.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Macaron Flowers Hair Clips', 150)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('Ribbon Ruffle Hair Clips', 150, './images/16.jpg')">
+      <img src="./images/16.jpg" alt="Ribbon Ruffle Hair Clips">
+      <h3>Ribbon Ruffle Hair Clip Each</h3>
+      <p class="price">Rs. 150.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Ribbon Ruffle Hair Clips', 150)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('Flower Patch Hair Clips', 150, './images/17.jpg')">
+      <img src="./images/17.jpg" alt="Flower Patch Hair Clips">
+      <h3>Flower Patch Hair Clip Each</h3>
+      <p class="price">Rs. 150.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Flower Patch Hair Clips', 150)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('The Gilded Wing Hair Clips', 150, './images/18.jpg')">
+      <img src="./images/18.jpg" alt="The Gilded Wing Hair Clips">
+      <h3>The Gilded Wing Hair Clip Each</h3>
+      <p class="price">Rs. 150.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('The Gilded Wing Hair Clips', 150)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('White Floral Daisy Jewelry Set', 1250, './images/19.jpg')">
+      <img src="./images/19.jpg" alt="White Floral Daisy Jewelry Set">
+      <h3>White Floral Daisy Jewelry Set</h3>
+      <p class="price">Rs. 1250.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Floral Daisy Blue Bracelet', 1250)">Buy on WhatsApp</button>
+    </div>
+
+    <div class="product" onclick="viewProduct('Whte and Gold Twisted Bracelet', 250, './images/20.jpg')">
+      <img src="./images/20.jpg" alt="Whte and Gold Twisted Bracelet">
+      <h3>Whte and Gold Twisted Bracelet</h3>
+      <p class="price">Rs. 250.00</p>
+      <button onclick="event.stopPropagation(); buyOnWhatsApp('Whte and Gold Twisted Bracelet', 250)">Buy on WhatsApp</button>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>Beadoria</h3>
+        <p>Elegant handmade jewelry crafted with love and sparkle ✨</p>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p><i class="fa-solid fa-phone"></i> +94 76 830 9656</p>
+        <p><i class="fa-solid fa-envelope"></i> beadoria.handmadejewelry@gmail.com</p>
+        <p><i class="fa-solid fa-location-dot"></i> Colombo, Sri Lanka</p>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <a href="https://www.tiktok.com/@beadoria81?_t=ZS-90axjf3ZHnu&_r=1" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-tiktok"></i> TikTok
+        </a>
+        <a href="https://www.instagram.com/beadoria_bliss?igsh=MXdkOW1nODl5aXd3aw==" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+        <a href="https://www.facebook.com/share/17VLJ6q3jG/" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-facebook-f"></i> Facebook
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Beadoria Handmade Jewelry. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./JS/script.js"></script>
+
+</body>
+</html>
